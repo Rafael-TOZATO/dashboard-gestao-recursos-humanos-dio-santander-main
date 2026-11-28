@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Designer.png" alt="Banner do Projeto" width="100%">
+  <img src="1795843666204.gif" alt="Dashboard de Gestão de Recursos Humanos — Projeto DIO + Santander" title="Dashboard de Gestão de Recursos Humanos — Projeto DIO + Santander" width="100%">
 </p>
 
 <p align="center">
