@@ -18,7 +18,6 @@
 <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-EA580C?style=flat-square&logo=git&logoColor=white" alt="Git"></a>
 <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://www.ibm.com/"><img src="https://img.shields.io/badge/IBM_Bob-2563EB?style=flat-square&logo=ibm&logoColor=white" alt="IBM Bob"></a>
-
 <a href="https://github.com/Rafael-TOZATO/dashboard-gestao-recursos-humanos-dio-santander"><img src="https://img.shields.io/badge/Branch_Protection-Ativo-15803D?style=flat-square&logo=githubactions&logoColor=white" alt="Branch Protection"></a>
 
 </div>
