@@ -54,7 +54,7 @@ O projeto transforma dados estruturados em indicadores e visualizações gerenci
 
 <div align="center">
 
-<img src="./Ecossistema%20Neon%20de%20Dados%20em%20A%C3%A7%C3%A3o.gif" alt="Ecossistema Neon de Dados em Ação" title="Ecossistema Neon de Dados em Ação" width="100%">
+<img src="./ecossistema-neon-dados-otimizado.gif" alt="Ecossistema Neon de Dados em Ação" title="Ecossistema Neon de Dados em Ação" width="100%">
 
 </div>
 
@@ -114,7 +114,7 @@ O repositório contempla práticas de organização e rastreabilidade:
 | `Dashboard_Gestao_Recursos_Humanos_DIO_Santander.pbix` | Projeto editável do Power BI |
 | `Dashboard_Gestao_Recursos_Humanos_DIO_Santander.pdf` | Versão para visualização |
 | `1795843666204.gif` | Banner principal |
-| `Ecossistema Neon de Dados em Ação.gif` | Banner tecnológico animado |
+| `ecossistema-neon-dados-otimizado.gif` | Banner tecnológico animado otimizado |
 
 ## Como Reproduzir
 
@@ -142,4 +142,7 @@ O arquivo PBIX contém o modelo e as visualizações. A atualização externa de
 **Engenharia Química | Qualidade & P&D | Dados | Power BI**
 
 <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Hub_Profissional-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Hub Profissional"></a>
-<a href="https://tozato-ai-core.vercel.app/"><img src="https://img.shields.io/badge/Tozato_AI_Core-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A
+<a href="https://tozato-ai-core.vercel.app/"><img src="https://img.shields.io/badge/Tozato_AI_Core-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Tozato AI Core"></a>
+<a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Executivo-PDF-BBF7D0?style=flat-square&logo=adobeacrobatreader&logoColor=14532D&labelColor=F0FDF4" alt="Currículo Executivo"></a>
+<a href="https://www.linkedin.com/in/rafaeltozato81"><img src="https://img.shields.io/badge/LinkedIn-Perfil-BAE6FD?style=flat-square&logo=linkedin&logoColor=0C4A6E&labelColor=F0F9FF" alt="LinkedIn"></a>
+<a
