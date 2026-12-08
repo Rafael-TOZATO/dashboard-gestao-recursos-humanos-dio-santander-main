@@ -1,87 +1,109 @@
-<p align="center">
-  <img src="1795843666204.gif" alt="Dashboard de Gestão de Recursos Humanos — Projeto DIO + Santander" title="Dashboard de Gestão de Recursos Humanos — Projeto DIO + Santander" width="100%">
-</p>
+ <div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-AI%20Engineer-success?style=for-the-badge&logo=git" alt="Status">
-  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-blue?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Governança-Indústria%204.0-orange?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
-  <img src="https://img.shields.io/badge/Python-%20AI-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python & IA">
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-purple?style=for-the-badge&logo=ercot&logoColor=white" alt="Lean Six Sigma">
-</p>
+<img src="1795843666204.gif" alt="Dashboard de Gestão de Recursos Humanos — Projeto DIO e Santander" title="Dashboard de Gestão de Recursos Humanos — Power BI" width="100%">
 
-# Dashboard de Gestão de RH (Power BI) desenvolvido com apoio da plataforma IBM Bob — inclui documentação da jornada técnica e resolução de desafios de ambiente.
+# DASHBOARD DE GESTÃO DE RECURSOS HUMANOS
 
-> **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**  
-> [Mauá, SP](mailto:ornelas.tozato@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rafaeltozato81) | [GitHub](https://github.com/Rafael-TOZATO) | [Portfólio PWA](https://tozato-dev-hub.vercel.app) | [Medium](https://medium.com/@ornelas.tozato)
+### BUSINESS INTELLIGENCE · POWER BI · ANÁLISE DE DADOS
 
-![Branch Protection](https://img.shields.io/badge/branch%20protection-active-success)
+**Projeto DIO + Santander | Inteligência de Negócios | Modelagem de Dados**
 
-Projeto desenvolvido em Power BI no contexto do desafio da DIO em parceria com o Santander.
+Desenvolvimento de um dashboard interativo de Recursos Humanos utilizando Power BI, com integração a banco de dados MySQL, tratamento de dados, modelagem relacional, indicadores e visualizações para apoio à tomada de decisão.
 
-O projeto tem como objetivo transformar dados estruturados de Recursos Humanos em indicadores e análises visuais para apoio à tomada de decisão.
+<br>
 
-## 🛠️ Jornada de Desenvolvimento e Configuração do Ambiente
+<a href="https://www.microsoft.com/pt-br/power-platform/products/power-bi"><img src="https://img.shields.io/badge/POWER_BI-Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=333333" alt="Power BI Desktop"></a>
+<a href="https://learn.microsoft.com/pt-br/power-query/"><img src="https://img.shields.io/badge/POWER_QUERY-ETL-0891B2?style=for-the-badge&logoColor=white" alt="Power Query"></a>
+<a href="https://learn.microsoft.com/pt-br/dax/"><img src="https://img.shields.io/badge/DAX-Modelagem-F0ABFC?style=for-the-badge" alt="DAX"></a>
 
-Este repositório documenta não apenas a entrega técnica do painel, mas também a resolução autônoma de desafios de infraestrutura e versionamento:
+<a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-Database-0284C7?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"></a>
+<a href="https://www.apachefriends.org/"><img src="https://img.shields.io/badge/XAMPP-Ambiente-EC7C23?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP"></a>
+<a href="https://www.phpmyadmin.net/"><img src="https://img.shields.io/badge/phpMyAdmin-Database_Admin-7C3AED?style=for-the-badge&logo=phpmyadmin&logoColor=white" alt="phpMyAdmin"></a>
 
-**Organização Inicial:** Estruturação local dos diretórios e artefatos do projeto em pastas para garantir a integridade dos arquivos.
+<a href="https://www.microsoft.com/pt-br/microsoft-365/excel"><img src="https://img.shields.io/badge/EXCEL-Planilhas-15803D?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"></a>
+<a href="https://git-scm.com/"><img src="https://img.shields.io/badge/GIT-Versionamento-EA580C?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
+<a href="https://github.com/"><img src="https://img.shields.io/badge/GITHUB-Repositório-334155?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.ibm.com/"><img src="https://img.shields.io/badge/IBM_BOB-Apoio_ao_Desenvolvimento-2563EB?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Bob"></a>
 
-**Adaptação de Ferramentas:** Utilização do editor integrado IBM Bob para conduzir a estruturação do código e dos fluxos de trabalho.
+<img src="https://img.shields.io/badge/BRANCH_PROTECTION-ATIVO-15803D?style=flat-square&logo=githubactions&logoColor=white" alt="Branch Protection Ativo">
 
-**Superação de Barreiras de Permissão:** Identificação de restrições de escrita no sistema de arquivos e ajuste de permissões para desbloquear a edição direta do arquivo de documentação (`README.md`).
+</div>
 
-**Instalação e Configuração de Controle de Versão:**
+## 📌 01. Visão Geral do Projeto
 
-Instalação autônoma do utilitário Git for Windows, configuração de identidade de usuário e e-mail via terminal integrado, realização de commits e publicação estruturada diretamente para o GitHub.
+Projeto desenvolvido no contexto do desafio da **Digital Innovation One — DIO, em parceria com o Santander**, com foco na construção de uma solução de Business Intelligence aplicada à Gestão de Recursos Humanos.
 
-## Objetivo
+O objetivo é transformar dados estruturados em informações gerenciais por meio de indicadores, relacionamentos e visualizações interativas.
 
-Desenvolver um dashboard de Gestão de Recursos Humanos utilizando Power BI, contemplando tratamento, modelagem, relacionamento e análise dos dados.
+A solução utiliza Power BI Desktop conectado a uma base de dados MySQL, com tratamento realizado no Power Query e modelagem para construção das análises.
 
-O projeto demonstra a aplicação prática de conceitos de Business Intelligence, modelagem de dados, Power Query, DAX e visualização de informações.
+O repositório também documenta a jornada técnica de desenvolvimento, incluindo organização dos arquivos, configuração do ambiente, utilização do IBM Bob e publicação no GitHub.
 
-## Fontes de Dados
+## 🎯 02. Objetivos
 
-Os dados utilizados no projeto foram estruturados em um banco de dados MySQL, montado localmente com apoio do XAMPP e do phpMyAdmin, contendo as tabelas Employee, Department, Department Locations, Project, Works e Dependent.
+- Desenvolver um dashboard de Gestão de Recursos Humanos.
+- Aplicar conceitos de Business Intelligence.
+- Estruturar e relacionar dados provenientes de banco de dados relacional.
+- Executar processos de ETL utilizando Power Query.
+- Aplicar conceitos de modelagem e medidas DAX.
+- Construir indicadores para análise gerencial.
+- Desenvolver visualizações para interpretação dos dados.
+- Documentar o processo de desenvolvimento e versionamento.
 
-O Power BI Desktop foi conectado a essa base para realizar a extração, o tratamento via Power Query e a modelagem dos dados que compõem o dashboard.
+## 📊 03. Indicadores do Dashboard
 
-## Dashboard
-
-O dashboard foi desenvolvido em página única, com foco em uma apresentação objetiva dos principais indicadores de Recursos Humanos.
-
-### Indicadores apresentados
+<div align="center">
 
 | Indicador | Resultado |
-|---|---:|
-| Total de empregados | 8 |
-| Total de departamentos | 3 |
-| Total de projetos | 6 |
-| Total de dependentes | 7 |
-| Total de horas trabalhadas | 2 mil |
+|:---|---:|
+| Total de empregados | **8** |
+| Total de departamentos | **3** |
+| Total de projetos | **6** |
+| Total de dependentes | **7** |
+| Total de horas trabalhadas | **2 mil** |
+
+</div>
 
 ### Análises desenvolvidas
 
-- Empregados por departamento
-- Horas trabalhadas por projeto
-- Dependentes por empregado
-- Salário por departamento e sexo
+**Empregados por Departamento**
 
-## Modelo de Dados
+Apresenta a distribuição dos empregados entre os departamentos da organização.
 
-O projeto utiliza um modelo relacional estruturado a partir de tabelas de Recursos Humanos.
+**Horas Trabalhadas por Projeto**
 
-Entre as entidades utilizadas estão:
+Apresenta a quantidade de horas registradas para cada projeto.
 
-- Employee
-- Department
-- Department Locations
-- Project
-- Works
-- Dependent
+**Dependentes por Empregado**
 
-Entre os principais relacionamentos utilizados estão:
+Apresenta a distribuição dos dependentes associados aos empregados.
+
+**Salário por Departamento e Sexo**
+
+Permite comparar a distribuição salarial entre departamentos e segmentos por sexo.
+
+## 🗄️ 04. Fontes de Dados e Banco de Dados
+
+Os dados utilizados no projeto foram estruturados em um banco de dados MySQL, montado localmente com apoio do XAMPP e do phpMyAdmin.
+
+A estrutura contempla as seguintes tabelas:
+
+| Tabela | Finalidade |
+|---|---|
+| Employee | Cadastro de empregados |
+| Department | Departamentos |
+| Department Locations | Localizações dos departamentos |
+| Project | Projetos |
+| Works | Registros de trabalho e horas |
+| Dependent | Dependentes dos empregados |
+
+O Power BI Desktop foi conectado à base para realizar a extração, o tratamento e a modelagem das informações.
+
+## 🔗 05. Modelagem de Dados
+
+O projeto utiliza um modelo relacional estruturado a partir das entidades de Recursos Humanos.
+
+**Principais relacionamentos:**
 
 - Employee → Works
 - Department → Employee
@@ -89,98 +111,149 @@ Entre os principais relacionamentos utilizados estão:
 - Project → Works
 - Employee → Dependent
 
-A configuração dos relacionamentos foi feita no modelo do Power BI, permitindo a integração das informações e a construção das análises.
+A configuração dos relacionamentos foi realizada no modelo do Power BI, permitindo integrar as informações e construir as análises apresentadas no dashboard.
 
-## Tratamento dos dados
+## ⚙️ 06. Tratamento e Preparação dos Dados
 
-O tratamento dos dados foi realizado utilizando o Power Query.
+O tratamento foi realizado utilizando o **Power Query**, contemplando atividades de preparação e padronização dos dados.
 
-Foram executadas etapas como:
+**Etapas documentadas:**
 
-- verificação das estruturas das tabelas;
-- definição dos tipos de dados;
-- conversão de campos numéricos;
-- configuração de campos de texto;
-- configuração de campos de data;
-- verificação de identificadores;
-- preparação das tabelas para o modelo;
-- validação dos relacionamentos;
-- aplicação das alterações no modelo.
+- Verificação das estruturas das tabelas.
+- Definição dos tipos de dados.
+- Conversão de campos numéricos.
+- Configuração de campos de texto.
+- Configuração de campos de data.
+- Verificação de identificadores.
+- Preparação das tabelas para o modelo.
+- Validação dos relacionamentos.
+- Aplicação das alterações no modelo.
 
-## Visualizações
+Essa etapa é fundamental para garantir consistência na estrutura das informações utilizadas nas análises.
 
-### Empregados por Departamento
+## 📈 07. Visualizações e Análises
 
-Apresenta a distribuição dos empregados entre os departamentos da organização.
+O dashboard foi desenvolvido em página única, com foco na apresentação objetiva dos principais indicadores de Recursos Humanos.
 
-### Horas Trabalhadas por Projeto
+| Visualização | Objetivo analítico |
+|---|---|
+| Empregados por Departamento | Distribuição do quadro de funcionários |
+| Horas Trabalhadas por Projeto | Análise da alocação de horas |
+| Dependentes por Empregado | Distribuição de dependentes |
+| Salário por Departamento e Sexo | Comparação da distribuição salarial |
 
-Apresenta a quantidade de horas registradas para cada projeto.
+As visualizações permitem explorar os dados sob diferentes perspectivas, contribuindo para uma interpretação consolidada das informações disponíveis.
 
-### Dependentes por Empregado
+## 🛠️ 08. Tecnologias e Ferramentas Utilizadas
 
-Apresenta a distribuição dos dependentes associados aos empregados.
+<div align="center">
 
-### Salário por Departamento e Sexo
+### BUSINESS INTELLIGENCE
 
-Permite comparar a distribuição salarial entre departamentos e segmentos por sexo.
+<a href="https://www.microsoft.com/pt-br/power-platform/products/power-bi"><img src="https://img.shields.io/badge/Power_BI-Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=333333" alt="Power BI Desktop"></a>
+<a href="https://learn.microsoft.com/pt-br/power-query/"><img src="https://img.shields.io/badge/Power_Query-ETL-0891B2?style=for-the-badge" alt="Power Query"></a>
+<a href="https://learn.microsoft.com/pt-br/dax/"><img src="https://img.shields.io/badge/DAX-Data_Analysis-F0ABFC?style=for-the-badge" alt="DAX"></a>
 
-## Tecnologias e ferramentas
+### BANCO DE DADOS E PREPARAÇÃO
 
-- Power BI Desktop
-- Power Query
-- DAX
-- MySQL
-- XAMPP
-- phpMyAdmin
-- Excel
-- GitHub
+<a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-Database-0284C7?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"></a>
+<a href="https://www.apachefriends.org/"><img src="https://img.shields.io/badge/XAMPP-Local_Server-EC7C23?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP"></a>
+<a href="https://www.phpmyadmin.net/"><img src="https://img.shields.io/badge/phpMyAdmin-Database_Admin-7C3AED?style=for-the-badge&logo=phpmyadmin&logoColor=white" alt="phpMyAdmin"></a>
+<a href="https://www.microsoft.com/pt-br/microsoft-365/excel"><img src="https://img.shields.io/badge/Excel-Data_Handling-15803D?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"></a>
 
-## Contexto do projeto
+### DESENVOLVIMENTO E VERSIONAMENTO
 
-Projeto desenvolvido como parte de uma atividade prática da plataforma DIO, em parceria com o Santander.
+<a href="https://www.ibm.com/"><img src="https://img.shields.io/badge/IBM_Bob-Development_Assistance-2563EB?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Bob"></a>
+<a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-Version_Control-EA580C?style=for-the-badge&logo=git&logoColor=white" alt="Git"></a>
+<a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-Repository-334155?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
-A atividade teve como foco o desenvolvimento de uma solução de análise de dados utilizando Power BI, envolvendo preparação dos dados, modelagem, relacionamentos, indicadores e visualização.
+</div>
 
-## Resultado
+## 🔄 09. Jornada de Desenvolvimento e Configuração do Ambiente
 
-O resultado é um dashboard interativo de Gestão de Recursos Humanos, estruturado para apresentar indicadores e análises de forma objetiva, permitindo uma visão consolidada das informações disponíveis na base de dados.
+Este repositório documenta não apenas a entrega técnica do painel, mas também os desafios enfrentados durante a preparação do ambiente e a publicação dos arquivos.
 
-O projeto também demonstra a importância da preparação e da modelagem dos dados antes da construção dos indicadores e visualizações.
+**Organização inicial**
 
-## Arquivos do projeto
+Estruturação local dos diretórios e artefatos do projeto para garantir a integridade e a organização dos arquivos.
 
-- `Dashboard_Gestao_Recursos_Humanos_DIO_Santander.pbix` — arquivo-fonte editável do Power BI.
-- `Dashboard_Gestao_Recursos_Humanos_DIO_Santander.pdf` — versão final do dashboard para visualização.
+**Adaptação de ferramentas**
 
-## Como Reproduzir o Dashboard
+Utilização do editor integrado IBM Bob como apoio à estruturação do trabalho e aos fluxos de desenvolvimento.
+
+**Resolução de permissões**
+
+Identificação de restrições de escrita no sistema de arquivos e ajuste de permissões para permitir a edição direta do README.md.
+
+**Configuração do controle de versão**
+
+Instalação do Git for Windows, configuração de identidade de usuário e e-mail via terminal integrado, realização de commits e publicação estruturada no GitHub.
+
+## 🔐 10. Governança e Rastreabilidade
+
+A organização do projeto contempla práticas de controle de versão e proteção do repositório.
+
+| Controle | Aplicação |
+|---|---|
+| Git | Histórico de alterações |
+| Commits | Registro das modificações |
+| GitHub | Hospedagem dos artefatos |
+| Branch Protection | Proteção da branch principal |
+| Documentação | Registro da jornada técnica |
+
+A proteção de branch contribui para estabelecer critérios de controle sobre alterações e preservar a integridade do repositório.
+
+## 📁 11. Arquivos do Projeto
+
+| Arquivo | Descrição |
+|---|---|
+| `Dashboard_Gestao_Recursos_Humanos_DIO_Santander.pbix` | Arquivo-fonte editável do Power BI |
+| `Dashboard_Gestao_Recursos_Humanos_DIO_Santander.pdf` | Versão do dashboard para visualização |
+| `1795843666204.gif` | Banner de apresentação do projeto |
+| `Ecossistema Neon de Dados em Ação.gif` | Banner animado do ecossistema tecnológico |
+
+## 🚀 12. Como Reproduzir o Dashboard
 
 1. Baixe o arquivo `Dashboard_Gestao_Recursos_Humanos_DIO_Santander.pbix` deste repositório.
-2. Abra o arquivo com o Power BI Desktop — os dados e visualizações já estão incorporados no arquivo, permitindo visualizar e interagir com o painel sem necessidade de conexão externa.
-3. Para atualizar com uma nova fonte de dados, é necessário recriar a base MySQL com a mesma estrutura de tabelas (Employee, Department, Department Locations, Project, Works, Dependent) via XAMPP/phpMyAdmin e reconfigurar a conexão no Power BI Desktop.
-4. Após reconectar a fonte, use a opção "Atualizar" no Power BI Desktop para recarregar o modelo com os dados atualizados.
+2. Abra o arquivo utilizando o Power BI Desktop.
+3. Explore os indicadores e as visualizações disponíveis no painel.
+4. Para atualizar os dados com uma nova fonte, recrie a base MySQL com a mesma estrutura de tabelas utilizando XAMPP e phpMyAdmin.
+5. Reconfigure a conexão no Power BI Desktop, caso necessário.
+6. Utilize a opção **Atualizar** para recarregar o modelo com os dados atualizados.
 
-## 💡 Próximos Passos
+O arquivo PBIX contém o modelo e as visualizações do projeto. A atualização com outra base depende da disponibilidade e compatibilidade da fonte de dados.
 
-- Implementação de medidas DAX avançadas para indicadores preditivos.
-- Criação de documentação complementar de validação de dados (QA).
+## 💡 13. Próximas Evoluções
 
-## Autor
+- Implementação de medidas DAX avançadas.
+- Desenvolvimento de indicadores adicionais de Recursos Humanos.
+- Ampliação das análises gerenciais.
+- Documentação complementar de validação de dados e QA.
+- Evolução da estrutura de modelagem e análise.
 
-**Rafael Ornelas Tozato**
+## 👤 Autor
 
-Engenharia Química | Qualidade & P&D | Dados | Power BI
+<div align="center">
 
-<p align="center">
-  <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Hub_Profissional-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Hub Profissional"></a>
-  <a href="https://tozato-ai-core.vercel.app/"><img src="https://img.shields.io/badge/Tozato_AI_Core-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Tozato AI Core"></a>
-  <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Executivo-PDF-BBF7D0?style=flat-square&logo=adobeacrobatreader&logoColor=14532D&labelColor=F0FDF4" alt="Currículo Executivo"></a>
-  <a href="https://www.linkedin.com/in/rafaeltozato81"><img src="https://img.shields.io/badge/LinkedIn-Perfil-BAE6FD?style=flat-square&logo=linkedin&logoColor=0C4A6E&labelColor=F0F9FF" alt="LinkedIn"></a>
-  <a href="https://github.com/Rafael-TOZATO"><img src="https://img.shields.io/badge/GitHub-Reposit%C3%B3rios-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="GitHub"></a>
-  <br>
-  <a href="https://www.agensi.io/creators/rafael-ornelas-tozato"><img src="https://img.shields.io/badge/Agensi.io-Creator-BFDBFE?style=flat-square&logoColor=1E3A8A&labelColor=EFF6FF" alt="Agensi.io"></a>
-  <a href="https://medium.com/@ornelas.tozato"><img src="https://img.shields.io/badge/Medium-Artigos-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Medium"></a>
-  <a href="https://dev.to/rafaeltozato"><img src="https://img.shields.io/badge/DEV-Community-E2E8F0?style=flat-square&logo=devdotto&logoColor=1E293B&labelColor=F8FAFC" alt="DEV Community"></a>
-  <a href="https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209"><img src="https://img.shields.io/badge/Microsoft_Learn-Transcript-E0F2FE?style=flat-square&logo=microsoft&logoColor=0369A1&labelColor=F0F9FF" alt="Microsoft Learn"></a>
-  <a href="mailto:ornelas.tozato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-FECDD3?style=flat-square&logo=gmail&logoColor=881337&labelColor=FFF1F2" alt="E-mail"></a>
-</p>
+# Rafael Ornelas Tozato
+
+**Engenharia Química | Qualidade & P&D | Dados | Power BI**
+
+<a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Hub_Profissional-Acessar-DBEAFE?style=flat-square&logo=vercel&logoColor=1E40AF&labelColor=F8FAFC" alt="Hub Profissional"></a>
+<a href="https://tozato-ai-core.vercel.app/"><img src="https://img.shields.io/badge/Tozato_AI_Core-Acessar-EDE9FE?style=flat-square&logo=vercel&logoColor=5B21B6&labelColor=FAF5FF" alt="Tozato AI Core"></a>
+<a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Executivo-PDF-DCFCE7?style=flat-square&logo=adobeacrobatreader&logoColor=166534&labelColor=F0FDF4" alt="Currículo Executivo"></a>
+<a href="https://www.linkedin.com/in/rafaeltozato81"><img src="https://img.shields.io/badge/LinkedIn-Perfil-DBEAFE?style=flat-square&logo=linkedin&logoColor=1D4ED8&labelColor=F8FAFC" alt="LinkedIn"></a>
+<a href="https://github.com/Rafael-TOZATO"><img src="https://img.shields.io/badge/GitHub-Repositórios-E2E8F0?style=flat-square&logo=github&logoColor=334155&labelColor=F8FAFC" alt="GitHub"></a>
+
+<a href="https://www.agensi.io/creators/rafael-ornelas-tozato"><img src="https://img.shields.io/badge/Agensi.io-Creator-DBEAFE?style=flat-square&logoColor=1E40AF&labelColor=F8FAFC" alt="Agensi.io"></a>
+<a href="https://medium.com/@ornelas.tozato"><img src="https://img.shields.io/badge/Medium-Artigos-E2E8F0?style=flat-square&logo=medium&logoColor=334155&labelColor=F8FAFC" alt="Medium"></a>
+<a href="https://dev.to/rafaeltozato"><img src="https://img.shields.io/badge/DEV-Community-E2E8F0?style=flat-square&logo=devdotto&logoColor=334155&labelColor=F8FAFC" alt="DEV Community"></a>
+<a href="https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209"><img src="https://img.shields.io/badge/Microsoft_Learn-Perfil-DBEAFE?style=flat-square&logo=microsoft&logoColor=1D4ED8&labelColor=F8FAFC" alt="Microsoft Learn"></a>
+<a href="mailto:ornelas.tozato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-FCE7F3?style=flat-square&logo=gmail&logoColor=9D174D&labelColor=FFF7FA" alt="E-mail"></a>
+
+<br>
+
+**Dados transformados em informação. Informação aplicada à tomada de decisão.**
+
+</div>
+
