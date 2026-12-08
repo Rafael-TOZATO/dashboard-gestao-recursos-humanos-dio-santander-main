@@ -8,8 +8,6 @@
 
 **Projeto DIO + Santander | Modelagem de Dados | Indicadores Gerenciais**
 
-**STACK TECNOLÓGICA**
-
 <a href="https://www.microsoft.com/pt-br/power-platform/products/power-bi"><img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=333333" alt="Power BI"></a>
 <a href="https://learn.microsoft.com/pt-br/power-query/"><img src="https://img.shields.io/badge/Power_Query-0891B2?style=flat-square&logoColor=white" alt="Power Query"></a>
 <a href="https://learn.microsoft.com/pt-br/dax/"><img src="https://img.shields.io/badge/DAX-8B5CF6?style=flat-square&logoColor=white" alt="DAX"></a>
@@ -20,8 +18,6 @@
 <a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-EA580C?style=flat-square&logo=git&logoColor=white" alt="Git"></a>
 <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://www.ibm.com/"><img src="https://img.shields.io/badge/IBM_Bob-2563EB?style=flat-square&logo=ibm&logoColor=white" alt="IBM Bob"></a>
-
-**GOVERNANÇA E VERSIONAMENTO**
 
 <a href="https://github.com/Rafael-TOZATO/dashboard-gestao-recursos-humanos-dio-santander"><img src="https://img.shields.io/badge/Branch_Protection-Ativo-15803D?style=flat-square&logo=githubactions&logoColor=white" alt="Branch Protection"></a>
 
