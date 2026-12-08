@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img src="1795843666204.gif" alt="Dashboard de Gestão de Recursos Humanos — DIO e Santander" title="Dashboard de Gestão de Recursos Humanos — Power BI" width="100%">
 
@@ -110,8 +111,17 @@ O repositório contempla práticas de organização e rastreabilidade:
 | `Dashboard_Gestao_Recursos_Humanos_DIO_Santander.pdf` | Versão para visualização |
 | `1795843666204.gif` | Banner principal |
 | `ecossistema-neon-dados-otimizado.gif` | Banner tecnológico animado otimizado |
+| `fluxo-reproducao-power-bi.gif` | Banner animado com as cinco etapas de reprodução |
 
 ## Como Reproduzir
+
+<div align="center">
+
+<img src="./fluxo-reproducao-power-bi.gif" alt="Fluxo animado de reprodução do projeto Power BI em cinco etapas" title="Como Reproduzir — Fluxo de Execução Power BI" width="100%">
+
+</div>
+
+**Etapas do processo:**
 
 1. Baixe o arquivo PBIX do repositório.
 2. Abra no Power BI Desktop.
@@ -140,4 +150,5 @@ O arquivo PBIX contém o modelo e as visualizações. A atualização externa de
 <a href="https://tozato-ai-core.vercel.app/"><img src="https://img.shields.io/badge/Tozato_AI_Core-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Tozato AI Core"></a>
 <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Executivo-PDF-BBF7D0?style=flat-square&logo=adobeacrobatreader&logoColor=14532D&labelColor=F0FDF4" alt="Currículo Executivo"></a>
 <a href="https://www.linkedin.com/in/rafaeltozato81"><img src="https://img.shields.io/badge/LinkedIn-Perfil-BAE6FD?style=flat-square&logo=linkedin&logoColor=0C4A6E&labelColor=F0F9FF" alt="LinkedIn"></a>
-<a
+
+</div>
