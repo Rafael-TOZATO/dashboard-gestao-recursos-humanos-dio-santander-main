@@ -152,3 +152,21 @@ O arquivo PBIX contém o modelo e as visualizações. A atualização externa de
 <a href="https://www.linkedin.com/in/rafaeltozato81"><img src="https://img.shields.io/badge/LinkedIn-Perfil-BAE6FD?style=flat-square&logo=linkedin&logoColor=0C4A6E&labelColor=F0F9FF" alt="LinkedIn"></a>
 
 </div>
+
+
+## Skill: HR Analytics & Workforce Intelligence
+
+Este repositório também disponibiliza uma especificação de habilidade para agentes de IA, voltada à análise de dados de Recursos Humanos e à construção orientada de soluções de Business Intelligence.
+
+O arquivo [`SKILL.md`](./SKILL.md) define um fluxo de trabalho para diagnóstico de dados, preparação no Power Query, modelagem, medidas DAX, desenho de dashboards, validação e documentação. Inclui salvaguardas para privacidade de dados de RH e limites explícitos para evitar indicadores sem suporte na fonte.
+
+A Skill utiliza este projeto como referência técnica demonstrativa. Os números apresentados no dashboard são dados da amostra do projeto e não devem ser interpretados como benchmarks corporativos.
+
+### Uso da Skill
+
+1. Disponibilize o arquivo `SKILL.md` ao agente compatível com o padrão aberto de Skills.
+2. Forneça os arquivos ou fontes de dados que podem ser analisados.
+3. Descreva a decisão de negócio e o público do dashboard.
+4. Solicite o diagnóstico, a modelagem, os indicadores e o plano de validação.
+
+A Skill orienta a análise e a implementação; a edição efetiva de arquivos PBIX depende de um ambiente compatível com Power BI Desktop.
